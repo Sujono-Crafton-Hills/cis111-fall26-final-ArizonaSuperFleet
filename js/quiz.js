@@ -46,7 +46,7 @@ resultContent.innerHTML = `
         <h2>${game.name}</h2>
         <p>${game.description}</p>
         <p class="game-tags">Tags: ${game.genres.join(", ")}</p>
-        <p><a href="${game.downloadhere}" target="_blank">Purchase or Download here</a></p>
+        <p class = "priceflash"><a href="${game.downloadhere}" target="_blank">Purchase or Download here</a></p>
     </div>
 `;
 quizSection.hidden = true;

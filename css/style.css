@@ -1,0 +1,299 @@
+/*fonts used*/
+@font-face {
+    font-family: "joystix monospace";
+    src: url("../fonts/joystix monospace.otf") format("opentype");
+}
+@font-face {
+    font-family: "HemiHead-Bold";
+    src: url("../fonts/HemiHead-Bold.otf") format("opentype");
+}
+
+/*index.html*/
+body{
+    background-color: #050221;
+    color: #ff008c;
+    font-family: "HemiHead-Bold", sans-serif;
+}
+
+
+h1{
+    font-family: "HemiHead-Bold", sans-serif;
+    font-size: 5.5vw;
+}
+
+#homescreenbanner{
+    width: 100%;
+    height: auto;
+    margin-top: 0.01vw;
+    margin-bottom: 0.01vw;
+    
+}
+
+.hero p {
+    font-family: "HemiHead-Bold", sans-serif;
+    font-size: 2vw;
+    line-height: 1.3;
+    text-align: center;
+    color:#e9baff;
+}
+
+.popular-categories h2{
+    text-align: center;
+    font-family: "HemiHead-Bold", sans-serif;
+    font-size: 4vw;
+    text-decoration: underline;
+}
+.popular-categories p{
+    text-align: center;
+    font-family: "HemiHead-Bold", sans-serif;
+    color:#00ffd0;
+    font-size: 4vw;
+    
+}
+
+h2{
+    font-family: "HemiHead-Bold", sans-serif;
+    font-size: 4vw;
+}
+
+/* navigation bar mechanics for index.html, also undertale reference*/
+nav a{
+    font-family: "joystix monospace", sans-serif;
+    color:#ff008c;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 3.5vw;
+    white-space: nowrap;
+}
+nav {
+    font-family: "joystix monospace", sans-serif;
+    display: flex;
+    flex-direction: row;
+    gap: 3vw;
+}
+nav a:hover{
+    color: #ffdbed;
+    text-decoration: none;
+}
+
+
+
+/*button design*/
+button{
+    font-family: "joystix monospace", sans-serif;
+    background-color: #ff008c;
+    color: #050221;
+    border: 4px solid transparent;
+    padding: 1vw 2vw;
+    font-size: 3vw;
+    cursor: pointer;
+    
+}
+button::before{
+    content: "❤";
+    font-family: "joystix monospace", sans-serif;
+    color:#ff0000;
+    visibility: hidden;
+}
+button:hover::before{
+    visibility: visible;
+}
+
+button:hover {
+    background-color: #000000;
+    border-color: yellow;
+    color: yellow;
+}
+
+.button-container {  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/*browse.html stuff*/
+#browsebanner {
+    color: #00ffd0;
+}
+#back-button {
+    display: none;
+    margin-bottom: 1.5rem;
+    font-size: 2vw;
+}
+/*sort by dropdown*/
+.sort-section label{
+    font-size: 3vw;
+}
+
+.sort-section select{
+    font-family: "joystix monospace", sans-serif;
+    font-size: 2vw;
+    padding: 0.5px;
+    background-color: #050221;
+    color: #ff008c;
+    border: 2px solid #ff008c;
+}
+
+/*basic gamecard structure*/
+#game-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.game-card {
+    display: grid;
+    grid-template-columns: 60% minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 1.5rem;
+    align-items: flex-start;
+    border: 2px solid #ff008c;
+    padding: 15px;
+    background-color: #050221;
+}
+
+#game-details-content {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+game-details-content img {
+    width: 40%;
+}
+
+#game-list[hidden] {
+    display: none;
+}
+
+/*gamecard layout design */
+
+
+.game-card img {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 100%;
+    height: auto;
+    font-size: 10vw;
+}
+
+.game-card h3{
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    font-size: 3vw;
+    color: yellow;
+}
+
+.game-card h3,
+.game-card p {
+    overflow-wrap: anywhere;
+}
+
+.game-card p {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0.4rem 0 0;
+    font-size: 2vw;
+}
+
+
+
+/*how it shows for when the card is selected for browse.html*/
+#game-details-content{
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+#game-details-content img {
+    width: 45vw;
+    border-radius: 6px;
+}
+
+#game-details-content .game-info h2{
+    margin-top: 0;
+    color: yellow;
+}
+
+#game-details-content .priceflash a {
+    color: #2bff00;
+    text-decoration: none;
+
+
+}
+#game-details-content .priceflash a:hover{
+    color: #fcffed;
+}
+
+
+/*quiz.html stuff*/
+.quiz-heading {
+    color:#00ffd0
+}
+
+.quiz-section p {
+    font-size: 1.8vw;
+    color: yellow; 
+}   
+
+.quiz-section select {
+    font-family: "joystix monospace", sans-serif;
+    font-size: 1.5vw;
+    padding: 0.5px;
+    background-color: #050221;
+    color: #ff008c;
+    border: 2px solid #ff008c;
+}
+
+.quiz-section button {
+    display: block;
+    margin: 20px auto;
+    font-size: 3.5vw;
+}
+
+
+#quiz-result-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;    
+}
+
+#quiz-result-content img {
+    width: 45vw;
+    border-radius: 6px;
+}
+.game-info {
+    display: block;
+    flex: 1;
+    min-width: 0;
+}
+#quiz-result .game-info h2 {
+    margin-top: 0;
+    color: yellow;
+}
+
+.game-info p {
+    text-align: left;
+    font-size: 2vw;
+}
+
+#quiz-result h2{ 
+    color: #00ffd0;
+    
+}
+
+.game-info .game-tags{
+    color: #e9baff;
+}
+
+#quiz-result #restart-quiz{
+    display: block;
+    margin: 2rem auto 0;
+    font-size: 3.5vw;
+}
+
+
+

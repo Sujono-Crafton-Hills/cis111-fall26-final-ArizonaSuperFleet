@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Homepage description">
+    <title>ChooseYours</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header> 
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Games</a>
+            <a href="quiz.html">Game Finder</a>
+        </nav>
+    </header>
+    <main>
+    <h1>Explore Games</h1>
+    <h2 id="browsebanner">Browse our collection and find something that matches your interests</h2>
+    
+    <!--sort section dropdown-->
+    <div class="sort-section">
+        <label for="genre-filter">Sort by:</label>
+        <select id="genre-filter">
+            <option value="all">All Genres</option>
+            <option value="RPG">RPG</option>
+            <option value="Action">Action</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Platformer">Platformer</option>
+            <option value="OpenWorld">Open World</option>
+            <option value="Anime">Anime</option>
+            <option value="Retro">Retro</option>
+            <option value="Horror">Horror</option>
+        </select>
+    </div>
+    
+    <!--the game card square thingy-->
+    <section id="game-list">
+    </section>
+
+    <!--details for the game-->
+    <section id="game-details" hidden>
+        <button id="back-button">back to game</button>
+        
+        <div id="game-details-content">
+        </div> 
+    </section>  
+
+    </main>
+
+    <footer>
+        <p>2026 ChooseYours. All rights reserved.</p>
+    </footer>
+
+
+<script src="js/games.js"></script>
+<script src="js/browse.js"></script>
+
+</body>
+</html>

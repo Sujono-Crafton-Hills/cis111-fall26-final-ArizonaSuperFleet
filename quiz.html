@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Homepage description">
+    <title>ChooseYours</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header> 
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Games</a>
+            <a href="quiz.html">Game Finder</a>
+        </nav>
+    </header>
+    <main>
+        <h1>ChooseYours: Find Your Next Game!</h1>
+        <h2 class="quiz-heading">Not sure what to play? Answer these three questions and we'll find a game that matches your interests!</h2>
+
+        <section class="quiz-section">
+            <div>
+                <p>Question 1: What type of game are you in the mood for?</p>
+                <select id="game-type">
+                    <!-- change the option values here when working on quiz.html js file-->
+                    <option value="select">Select an option</option>
+                    <option value="adventure">Adventure/Exploration</option>
+                    <option value="horror">Horror/Survival</option>
+                    <option value="rpg">RPG/Fantasy</option>
+                    <option value="simulation">Simulation/Cozy</option>
+                </select>
+
+                <p>Question 2: What's your preferred budget?</p>
+                <select id="budget">
+                    <option value="select">Select an option</option>
+                    <option value="free">Free</option>
+                    <option value="under20">Under $20</option>
+                    <option value="20to40">$20-$40</option>
+                    <option value="nolimit">No budget limit</option>
+                </select>
+
+                <p>Question 3: How do you prefer to play?</p>
+                <select id="play-style">
+                    <option value="select">Select an option</option>
+                    <option value="singleplayer">Single Player</option>
+                    <option value="multiplayer">Multiplayer/Co-op</option>
+                    <option value="both">Either is fine</option>
+                </select>
+
+                <button id="find-game-button">Find My Game!</button>
+            </div>
+        </section>
+        <section id="quiz-result" hidden>
+            <h2>Recommended Game:</h2>
+            <div id="quiz-result-content"></div>
+            <button id="restart-quiz" type="button">Take Quiz Again</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>2026 ChooseYours. All rights reserved.</p>
+    </footer>
+
+    <script src="js/games.js"></script>
+    <script src="js/quiz.js"></script>
+
+
+
+</body>
+</html>

@@ -295,5 +295,12 @@ game-details-content img {
     font-size: 3.5vw;
 }
 
+#quiz-result .priceflash a {
+    color: #2bff00;
+    text-decoration: none;
 
 
+}
+#quiz-result .priceflash a:hover{
+    color: #fcffed;
+}
